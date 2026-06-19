@@ -1,3 +1,4 @@
 rag-app/.env
 rag-app/node_modules
+rag-app/uploads
 embedding-service/node_modules
