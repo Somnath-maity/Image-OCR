@@ -1,5 +1,3 @@
-Good. Everything is safely stopped.
-
   ---
   What you accomplished today:
 
