@@ -51,6 +51,10 @@ curl.exe -X POST http://localhost:8000/ingest -F "images=@image.jpg" -F "images=
     -H "Content-Type: application/json" \
     -d '{"question": "What is shown in the image?", "sessionId": "test-1"}'
 
+    curl.exe -X POST http://localhost:8000/query \
+    -H "Content-Type: application/json" \
+    -d '{"question": "What is shown in the image?", "sessionId": "test-1"}'
+
   # 3. Follow-up question (tests chat history)
   curl -X POST http://localhost:8000/query \
     -H "Content-Type: application/json" \
