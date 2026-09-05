@@ -75,7 +75,7 @@ Create `rag-app/.env`:
 
 ```env
 PORTKEY_API_KEY=your-api-key
-PORTKEY_BASE_URL=https://portkeygateway.perficient.com/v1
+PORTKEY_BASE_URL=Your Base URL/ Slug(If using portkey AI Gatweay)
 PORTKEY_MODEL=@aws-bedrock-use2/global.anthropic.claude-opus-4-5-20251101-v1:0
 2. Start Docker services
 
